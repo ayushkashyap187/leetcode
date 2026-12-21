@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0198-house-robber](https://github.com/ayushkashyap187/leetcode/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/ayushkashyap187/leetcode/tree/master/0213-house-robber-ii) |
 | [0509-fibonacci-number](https://github.com/ayushkashyap187/leetcode/tree/master/0509-fibonacci-number) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushkashyap187/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushkashyap187/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Hash Table
 |  |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1662-check-if-two-string-arrays-are-equivalent](https://github.com/ayushkashyap187/leetcode/tree/master/1662-check-if-two-string-arrays-are-equivalent) |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/ayushkashyap187/leetcode/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/ayushkashyap187/leetcode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushkashyap187/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2785-sort-vowels-in-a-string](https://github.com/ayushkashyap187/leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushkashyap187/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
 ## Stack
