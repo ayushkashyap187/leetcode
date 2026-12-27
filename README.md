@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ayushkashyap187/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2785-sort-vowels-in-a-string](https://github.com/ayushkashyap187/leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/ayushkashyap187/leetcode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/ayushkashyap187/leetcode/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2520-count-the-digits-that-divide-a-number](https://github.com/ayushkashyap187/leetcode/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushkashyap187/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2652-sum-multiples](https://github.com/ayushkashyap187/leetcode/tree/master/2652-sum-multiples) |
+| [3894-traffic-signal-color](https://github.com/ayushkashyap187/leetcode/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -187,4 +189,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushkashyap187/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Simulation
+|  |
+| ------- |
+| [3894-traffic-signal-color](https://github.com/ayushkashyap187/leetcode/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
