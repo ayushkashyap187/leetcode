@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/ayushkashyap187/leetcode/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/ayushkashyap187/leetcode/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ayushkashyap187/leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushkashyap187/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/ayushkashyap187/leetcode/tree/master/0209-minimum-size-subarray-sum) |
 | [1004-max-consecutive-ones-iii](https://github.com/ayushkashyap187/leetcode/tree/master/1004-max-consecutive-ones-iii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/ayushkashyap187/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Depth-First Search
 |  |
 | ------- |
